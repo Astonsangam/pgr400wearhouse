@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+{% block content %}
+    <div class="content-section">
+        <form method="POST" action="">
+            {{ form.hidden_tag() }}
+            <fieldset class="form-group">
+                <legend class="border-bottom mb-4">{{ title }}</legend>
+                <div class="form-group mb-3">
+                    {{ form.name.label(class="form-control-label") }}
+                    {% if form.name.errors %}
+                        {{ form.name(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.name.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.name(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.category.label(class="form-control-label") }}
+                    {% if form.category.errors %}
+                        {{ form.category(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.category.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.category(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.sku.label(class="form-control-label") }}
+                    {% if form.sku.errors %}
+                        {{ form.sku(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.sku.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.sku(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.quantity.label(class="form-control-label") }}
+                    {% if form.quantity.errors %}
+                        {{ form.quantity(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.quantity.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.quantity(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.price.label(class="form-control-label") }}
+                    {% if form.price.errors %}
+                        {{ form.price(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.price.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.price(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.reorder_threshold.label(class="form-control-label") }}
+                    {% if form.reorder_threshold.errors %}
+                        {{ form.reorder_threshold(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.reorder_threshold.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.reorder_threshold(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.expiry_date.label(class="form-control-label") }}
+                    {% if form.expiry_date.errors %}
+                        {{ form.expiry_date(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.expiry_date.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.expiry_date(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.barcode_data.label(class="form-control-label") }}
+                    {% if form.barcode_data.errors %}
+                        {{ form.barcode_data(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.barcode_data.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.barcode_data(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.supplier.label(class="form-control-label") }}
+                    {% if form.supplier.errors %}
+                        {{ form.supplier(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.supplier.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.supplier(class="form-control") }}
+                    {% endif %}
+                </div>
+                <div class="form-group mb-3">
+                    {{ form.location.label(class="form-control-label") }}
+                    {% if form.location.errors %}
+                        {{ form.location(class="form-control is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.location.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.location(class="form-control") }}
+                    {% endif %}
+                </div>
+            </fieldset>
+            <div class="form-group mb-3">
+                {{ form.submit(class="btn btn-outline-info") }}
+            </div>
+        </form>
+    </div>
+{% endblock content %}

@@ -1,0 +1,14 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-Login
+Flask-Bcrypt
+python-dotenv
+requests
+Flask-WTF
+SQLAlchemy
+gunicorn
+eventlet # For gunicorn worker
+psycopg2-binary # Or other database driver like PyMySQL
+qrcode
+wtforms-sqlalchemy
